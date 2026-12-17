@@ -4,12 +4,40 @@
       <meta charset="UTF-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <title>Villa Azzurra</title>
+      <link rel="icon" href="assets/images/logo/favicon.svg" type="image/svg+xml" />
+      <link rel="preconnect" href="https://fonts.googleapis.com" />
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" />
       <link rel="stylesheet" href="css/style.css" />
    </head>
    <body>
-      <h1>Villa Azzurra</h1>
-      <p>Velkommen til Amalfikysten</p>
-      <div id="booking"></div>
+      <header class="site-header">
+         <nav class="site-nav">
+            <a href="#">Rom</a>
+            <a href="#">Restaurant</a>
+            <a href="#">Spa</a>
+         </nav>
+         <a href="/" class="site-logo">
+            <img src="assets/images/logo/wordmark.svg" alt="Villa Azzurra" />
+         </a>
+         <a href="#booking" class="button">Bestill</a>
+      </header>
+
+      <main>
+         <section class="hero">
+            <img src="assets/images/logo/logo.svg" alt="Villa Azzurra – Costiera Amalfitana" class="hero-logo" />
+            <h1>Velkommen til Amalfikysten</h1>
+            <p>Et lite hotell i skråningen, med sitrontrær, terrasser og utsikt over Middelhavet.</p>
+         </section>
+
+         <section id="booking" class="booking"></section>
+      </main>
+
+      <footer class="site-footer">
+         <img src="assets/images/logo/logo-white.svg" alt="Villa Azzurra" class="footer-logo" />
+         <p>Villa Azzurra · Amalfi, Italia · Et fiktivt hotell</p>
+      </footer>
+
       <script type="module" src="js/booking.js"></script>
    </body>
 </html>
