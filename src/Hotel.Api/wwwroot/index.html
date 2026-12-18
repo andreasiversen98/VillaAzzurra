@@ -3,41 +3,43 @@
    <head>
       <meta charset="UTF-8" />
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <title>Villa Azzurra</title>
+      <title>Villa Azzurra – hotell på Amalfikysten</title>
       <link rel="icon" href="assets/images/logo/favicon.svg" type="image/svg+xml" />
       <link rel="preconnect" href="https://fonts.googleapis.com" />
       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
       <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap" />
       <link rel="stylesheet" href="css/style.css" />
+      <link rel="stylesheet" href="css/admin.css" />
    </head>
    <body>
-      <header class="site-header">
-         <nav class="site-nav">
-            <a href="#">Rom</a>
-            <a href="#">Restaurant</a>
-            <a href="#">Spa</a>
-         </nav>
-         <a href="/" class="site-logo">
-            <img src="assets/images/logo/wordmark.svg" alt="Villa Azzurra" />
-         </a>
-         <a href="#booking" class="button">Bestill</a>
-      </header>
-
-      <main>
-         <section class="hero">
-            <img src="assets/images/logo/logo.svg" alt="Villa Azzurra – Costiera Amalfitana" class="hero-logo" />
-            <h1>Velkommen til Amalfikysten</h1>
-            <p>Et lite hotell i skråningen, med sitrontrær, terrasser og utsikt over Middelhavet.</p>
-         </section>
-
-         <section id="booking" class="booking"></section>
-      </main>
-
-      <footer class="site-footer">
-         <img src="assets/images/logo/logo-white.svg" alt="Villa Azzurra" class="footer-logo" />
-         <p>Villa Azzurra · Amalfi, Italia · Et fiktivt hotell</p>
-      </footer>
-
-      <script type="module" src="js/booking.js"></script>
+      <div id="app"></div>
+      <script src="model.js"></script>
+      <script src="pages/header.js"></script>
+      <script src="pages/footer.js"></script>
+      <script src="pages/roomCard.js"></script>
+      <script src="pages/admin/adminSidebar.js"></script>
+      <script src="pages/homePage/homePageView.js"></script>
+      <script src="pages/homePage/homePageController.js"></script>
+      <script src="pages/roomsPage/roomsPageView.js"></script>
+      <script src="pages/roomPage/roomPageView.js"></script>
+      <script src="pages/roomPage/roomPageController.js"></script>
+      <script src="pages/bookingPage/bookingPageView.js"></script>
+      <script src="pages/bookingPage/bookingPageController.js"></script>
+      <script src="pages/myBookingPage/myBookingPageView.js"></script>
+      <script src="pages/myBookingPage/myBookingPageController.js"></script>
+      <script src="pages/restaurantPage/restaurantPageView.js"></script>
+      <script src="pages/spaPage/spaPageView.js"></script>
+      <script src="pages/aboutPage/aboutPageView.js"></script>
+      <script src="pages/contactPage/contactPageView.js"></script>
+      <script src="pages/admin/dashboardView.js"></script>
+      <script src="pages/admin/dashboardController.js"></script>
+      <script src="pages/admin/bookingsView.js"></script>
+      <script src="pages/admin/bookingsController.js"></script>
+      <script src="pages/admin/roomsView.js"></script>
+      <script src="pages/admin/roomsController.js"></script>
+      <script src="sampleData.js"></script>
+      <script src="view.js"></script>
+      <script src="router.js"></script>
+      <script src="controller.js"></script>
    </body>
 </html>
