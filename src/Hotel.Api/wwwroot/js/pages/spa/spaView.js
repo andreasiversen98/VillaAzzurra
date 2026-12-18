@@ -9,7 +9,7 @@ function spaView() {
          </section>
 
          <section class="split">
-            ${getImage({ url: "https://images.unsplash.com/photo-1797398061493-88d9ef46e760?w=1200&q=80&auto=format&fit=crop", alt: "Behandlingsrom med utsikt" }, "split-image")}
+            ${getImage({ url: "https://images.unsplash.com/photo-1761470575018-135c213340eb?w=1200&q=80&auto=format&fit=crop", alt: "Dampbad med varmt lys" }, "split-image")}
             <div class="split-text">
                <p class="eyebrow">Ro og velvære</p>
                <h2>Et lite spa i skråningen</h2>

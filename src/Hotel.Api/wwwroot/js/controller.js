@@ -6,6 +6,7 @@ function setView(selectedPage) {
       model.app.currentPage = selectedPage;
       model.app.menuOpen = false;
       model.app.sentForm = "";
+      location.hash = selectedPage;
       window.scrollTo(0, 0);
    }
    const currentView = router[model.app.currentPage];
@@ -83,4 +84,12 @@ function countNights(checkIn, checkOut) {
    return Math.round(milliseconds / (24 * 60 * 60 * 1000));
 }
 
-setView();
+function setViewFromHash() {
+   let page = location.hash.slice(1);
+   if (!router[page]) page = "home";
+   if (page === "room" && !model.viewState.room.roomId) page = "rooms";
+   setView(page);
+}
+
+window.onhashchange = setViewFromHash;
+setViewFromHash();
