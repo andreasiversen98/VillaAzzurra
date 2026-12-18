@@ -13,9 +13,9 @@ function createSampleRooms() {
          description: "Et lyst og rolig rom i første etasje, med vinduer mot sitronhagen. Om morgenen kjenner du duften av sitrontrærne.",
          amenities: ["Dobbeltseng", "Bad med dusj", "Aircondition", "Gratis wifi", "Kaffemaskin"],
          images: [
-            { url: "", alt: "Soverom mot sitronhagen" },
-            { url: "", alt: "Bad med dusj" },
-            { url: "", alt: "Utsikt mot hagen" },
+            { url: "https://images.unsplash.com/photo-1611971263023-105938ce12ed?w=1200&q=80&auto=format&fit=crop", alt: "Soverom mot sitronhagen" },
+            { url: "https://images.unsplash.com/photo-1611971263575-ab653c31a5a9?w=1200&q=80&auto=format&fit=crop", alt: "Bad med dusj" },
+            { url: "https://images.unsplash.com/photo-1763066696319-d1093663bbd2?w=1200&q=80&auto=format&fit=crop", alt: "Utsikt mot hagen" },
          ],
       },
       {
@@ -31,10 +31,10 @@ function createSampleRooms() {
          description: "Klassisk rom med fransk balkong og utsikt rett ut over Middelhavet. Majolikafliser på gulvet og hvite linlaken.",
          amenities: ["Dobbeltseng", "Fransk balkong", "Bad med dusj", "Aircondition", "Gratis wifi", "Minibar"],
          images: [
-            { url: "", alt: "Soverom med havutsikt" },
-            { url: "", alt: "Fransk balkong" },
-            { url: "", alt: "Bad med majolikafliser" },
-            { url: "", alt: "Utsikt over Middelhavet" },
+            { url: "https://images.unsplash.com/photo-1793963050214-4e7a9468c709?w=1200&q=80&auto=format&fit=crop", alt: "Soverom med havutsikt" },
+            { url: "https://images.unsplash.com/photo-1702830499141-a0634d87d6af?w=1200&q=80&auto=format&fit=crop", alt: "Fransk balkong" },
+            { url: "https://images.unsplash.com/photo-1623111771732-6eadcf47b60b?w=1200&q=80&auto=format&fit=crop", alt: "Bad med majolikafliser" },
+            { url: "https://images.unsplash.com/photo-1569314516237-411aa03c2a44?w=1200&q=80&auto=format&fit=crop", alt: "Utsikt over Middelhavet" },
          ],
       },
       {
@@ -50,9 +50,9 @@ function createSampleRooms() {
          description: "Romslig deluxe-rom med egen terrasse, to solsenger og et lite bord for frokost i solen.",
          amenities: ["Dobbeltseng", "Privat terrasse", "Badekar", "Aircondition", "Gratis wifi", "Minibar"],
          images: [
-            { url: "", alt: "Deluxe-rom med terrasse" },
-            { url: "", alt: "Terrasse med solsenger" },
-            { url: "", alt: "Badekar" },
+            { url: "https://images.unsplash.com/photo-1777017246552-8b0e36b92d52?w=1200&q=80&auto=format&fit=crop", alt: "Deluxe-rom med terrasse" },
+            { url: "https://images.unsplash.com/photo-1790939038591-9705af9434aa?w=1200&q=80&auto=format&fit=crop", alt: "Terrasse med solsenger" },
+            { url: "https://images.unsplash.com/photo-1631773022853-905dfbd2cdf8?w=1200&q=80&auto=format&fit=crop", alt: "Badekar" },
          ],
       },
       {
@@ -68,9 +68,9 @@ function createSampleRooms() {
          description: "Stort familierom med dobbeltseng og to enkeltsenger i en egen alkove. Kort vei til bassenget.",
          amenities: ["Dobbeltseng og to enkeltsenger", "Bad med badekar", "Aircondition", "Gratis wifi", "Barneseng på forespørsel"],
          images: [
-            { url: "", alt: "Familierom" },
-            { url: "", alt: "Alkove med enkeltsenger" },
-            { url: "", alt: "Bad" },
+            { url: "https://images.unsplash.com/photo-1779870458288-95fd59cd2c5b?w=1200&q=80&auto=format&fit=crop", alt: "Familierom" },
+            { url: "https://images.unsplash.com/photo-1722095454514-661600984095?w=1200&q=80&auto=format&fit=crop", alt: "Alkove med enkeltsenger" },
+            { url: "https://images.unsplash.com/photo-1631773022877-b981bb73c8c0?w=1200&q=80&auto=format&fit=crop", alt: "Bad" },
          ],
       },
       {
@@ -86,10 +86,10 @@ function createSampleRooms() {
          description: "Junior suite med sittegruppe, sovesofa og stor balkong mellom sitrontrærne. Perfekt for tre.",
          amenities: ["Dobbeltseng og sovesofa", "Stor balkong", "Bad med regndusj", "Aircondition", "Gratis wifi", "Minibar", "Badekåper"],
          images: [
-            { url: "", alt: "Junior suite med sittegruppe" },
-            { url: "", alt: "Balkong mellom sitrontrærne" },
-            { url: "", alt: "Bad med regndusj" },
-            { url: "", alt: "Panoramautsikt" },
+            { url: "https://images.unsplash.com/photo-1776876648949-63ccabf63b10?w=1200&q=80&auto=format&fit=crop", alt: "Junior suite med sittegruppe" },
+            { url: "https://images.unsplash.com/photo-1609602126247-4ab7188b4aa1?w=1200&q=80&auto=format&fit=crop", alt: "Balkong mellom sitrontrærne" },
+            { url: "https://images.unsplash.com/photo-1717497043540-d45bf85e5d38?w=1200&q=80&auto=format&fit=crop", alt: "Bad med regndusj" },
+            { url: "https://images.unsplash.com/photo-1596569207858-466382cf0415?w=1200&q=80&auto=format&fit=crop", alt: "Panoramautsikt" },
          ],
       },
       {
@@ -105,10 +105,10 @@ function createSampleRooms() {
          description: "Hotellets beste rom øverst i skråningen. Egen takterrasse med boblebad og utsikt over hele kysten fra Positano til Amalfi.",
          amenities: ["Kingsize-seng", "Takterrasse med boblebad", "Stue", "Bad med badekar og dusj", "Aircondition", "Gratis wifi", "Minibar", "Badekåper"],
          images: [
-            { url: "", alt: "Suite med stue" },
-            { url: "", alt: "Takterrasse med boblebad" },
-            { url: "", alt: "Soverom" },
-            { url: "", alt: "Solnedgang fra terrassen" },
+            { url: "https://images.unsplash.com/photo-1631049421788-6ce0054149f0?w=1200&q=80&auto=format&fit=crop", alt: "Suite med stue" },
+            { url: "https://images.unsplash.com/photo-1782113326471-f7db73d27b61?w=1200&q=80&auto=format&fit=crop", alt: "Takterrasse med boblebad" },
+            { url: "https://images.unsplash.com/photo-1790419683322-b08a7050c424?w=1200&q=80&auto=format&fit=crop", alt: "Soverom" },
+            { url: "https://images.unsplash.com/photo-1784334119005-e78aa24423d4?w=1200&q=80&auto=format&fit=crop", alt: "Solnedgang fra terrassen" },
          ],
       },
    ];

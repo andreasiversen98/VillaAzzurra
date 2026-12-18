@@ -36,7 +36,7 @@ function footerComponent() {
             </div>
          </div>
          <div class="footer-bottom">
-            <p>© 2026 Villa Azzurra · Et fiktivt hotell laget som skoleprosjekt</p>
+            <p>© 2026 Villa Azzurra · Et fiktivt hotell laget som skoleprosjekt · Foto: Unsplash</p>
             <a onclick="setView('adminDashboard')">Admin</a>
          </div>
       </footer>

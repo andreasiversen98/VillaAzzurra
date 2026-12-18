@@ -9,7 +9,7 @@ function restaurantView() {
          </section>
 
          <section class="split">
-            ${getPlaceholder("Terrassen ved solnedgang", "split-image")}
+            ${getImage({ url: "https://images.unsplash.com/photo-1641924672016-a77e3999a87b?w=1200&q=80&auto=format&fit=crop", alt: "Terrassen ved solnedgang" }, "split-image")}
             <div class="split-text">
                <p class="eyebrow">Om restauranten</p>
                <h2>Fra havet og hagen</h2>

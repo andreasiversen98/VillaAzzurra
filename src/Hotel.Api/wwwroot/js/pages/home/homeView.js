@@ -23,7 +23,6 @@ function homeView() {
                </label>
                <button class="button" onclick="searchRooms()">${getIcon("search")} Se ledige rom</button>
             </div>
-            <p class="placeholder-tag">Illustrasjon – plassholder for foto</p>
          </section>
 
          <section class="section intro">
@@ -67,7 +66,7 @@ function homeView() {
          </section>
 
          <section class="split">
-            ${getPlaceholder("Restauranten på terrassen", "split-image")}
+            ${getImage({ url: "https://images.unsplash.com/photo-1793820667358-b032236ac814?w=1200&q=80&auto=format&fit=crop", alt: "Restauranten på terrassen" }, "split-image")}
             <div class="split-text">
                <p class="eyebrow">Ristorante Limonaia</p>
                <h2>Middag under sitrontrærne</h2>
@@ -77,7 +76,7 @@ function homeView() {
          </section>
 
          <section class="split split-reverse">
-            ${getPlaceholder("Spa med utsikt over havet", "split-image")}
+            ${getImage({ url: "https://images.unsplash.com/photo-1797328046902-74a56b7eee6b?w=1200&q=80&auto=format&fit=crop", alt: "Spa med utsikt over havet" }, "split-image")}
             <div class="split-text">
                <p class="eyebrow">Spa Azzurra</p>
                <h2>Ro, sitron og sjøluft</h2>

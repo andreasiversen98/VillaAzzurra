@@ -17,7 +17,7 @@ function contactView() {
          </section>
 
          <section class="split">
-            ${getPlaceholder("Kart over Amalfikysten", "split-image")}
+            ${getImage({ url: "https://images.unsplash.com/photo-1614591184338-bd97fac10e22?w=1200&q=80&auto=format&fit=crop", alt: "Positano sett fra lufta" }, "split-image")}
             <div class="split-text">
                <p class="eyebrow">Beliggenhet</p>
                <h2>Mellom Positano og Amalfi</h2>

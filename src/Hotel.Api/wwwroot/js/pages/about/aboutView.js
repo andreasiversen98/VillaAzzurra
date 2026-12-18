@@ -43,25 +43,25 @@ function aboutView() {
             </div>
             <div class="photo-grid">
             <figure class="gallery-item wide">
-               ${getPlaceholder("Utsikt fra terrassen")}
+               ${getImage({ url: "https://images.unsplash.com/photo-1569314516237-411aa03c2a44?w=800&q=80&auto=format&fit=crop", alt: "Utsikt over kysten" })}
             </figure>
             <figure class="gallery-item">
-               ${getPlaceholder("Suite Azzurra")}
+               ${getImage({ url: "https://images.unsplash.com/photo-1776876648949-63ccabf63b10?w=800&q=80&auto=format&fit=crop", alt: "Junior Suite Limone" })}
             </figure>
             <figure class="gallery-item">
-               ${getPlaceholder("Frokost under sitrontrærne")}
+               ${getImage({ url: "https://images.unsplash.com/photo-1744731057799-be86ef10be54?w=800&q=80&auto=format&fit=crop", alt: "Frokost på terrassen" })}
             </figure>
             <figure class="gallery-item">
-               ${getPlaceholder("Bassenget")}
+               ${getImage({ url: "https://images.unsplash.com/photo-1782113274194-1a102c318890?w=800&q=80&auto=format&fit=crop", alt: "Bassenget" })}
             </figure>
             <figure class="gallery-item wide">
-               ${getPlaceholder("Restauranten om kvelden")}
+               ${getImage({ url: "https://images.unsplash.com/photo-1695882812995-3f8166b0b5ad?w=800&q=80&auto=format&fit=crop", alt: "Restauranten ved vannet" })}
             </figure>
             <figure class="gallery-item">
-               ${getPlaceholder("Spa")}
+               ${getImage({ url: "https://images.unsplash.com/photo-1797398061493-88d9ef46e760?w=800&q=80&auto=format&fit=crop", alt: "Spa" })}
             </figure>
             <figure class="gallery-item">
-               ${getPlaceholder("Amalfi fra båt")}
+               ${getImage({ url: "https://images.unsplash.com/photo-1595971785000-610dc20aa6a3?w=800&q=80&auto=format&fit=crop", alt: "Amalfi fra båt" })}
             </figure>
             </div>
          </section>
