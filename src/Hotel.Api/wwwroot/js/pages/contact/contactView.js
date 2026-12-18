@@ -63,15 +63,13 @@ function contactView() {
                      </details>
                   </div>
                </div>
-               ${model.app.sentForm === "contact" ? getFormThanks() : /*html*/ `
-                  <div class="form form-card">
-                     <h3>Send oss en melding</h3>
-                     <label>Navn<input type="text" required /></label>
-                     <label>E-post<input type="email" required /></label>
-                     <label>Melding<textarea rows="5" required></textarea></label>
-                     <button class="button" onclick="sendForm('contact')">Send melding</button>
-                  </div>
-               `}
+               <div class="form form-card">
+                  <h3>Send oss en melding</h3>
+                  <label>Navn<input type="text" required /></label>
+                  <label>E-post<input type="email" required /></label>
+                  <label>Melding<textarea rows="5" required></textarea></label>
+                  <button class="button">Send melding</button>
+               </div>
             </div>
          </section>
       </main>

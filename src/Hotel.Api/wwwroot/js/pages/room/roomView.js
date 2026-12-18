@@ -37,7 +37,7 @@ function roomView() {
                   <aside class="booking-card">
                      <p class="price"><small>fra</small> ${formatPrice(room.pricePerNight)} <small>/ natt</small></p>
                      <p>Prisen gjelder for hele rommet, inkludert skatter.</p>
-                     <a class="button button-block" onclick="startBooking(${room.id})">Bestill dette rommet</a>
+                     <a class="button button-block" onclick="setView('booking')">Bestill dette rommet</a>
                      <a class="link-arrow" onclick="setView('contact')">Spørsmål? Kontakt oss ${getIcon("arrow-right")}</a>
                   </aside>
                </div>
@@ -53,7 +53,7 @@ function getGalleryThumbs(room, selectedImage) {
    for (let index = 0; index < room.images.length; index++) {
       const active = index === selectedImage ? "active" : "";
       html += /*html*/ `
-         <button class="gallery-thumb ${active}" onclick="selectImage(${index})">
+         <button class="gallery-thumb ${active}">
             ${getImage(room.images[index])}
          </button>
       `;

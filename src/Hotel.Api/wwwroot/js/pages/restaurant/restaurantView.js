@@ -96,28 +96,26 @@ function restaurantView() {
                <p class="eyebrow">Prenota</p>
                <h2>Bestill bord</h2>
             </div>
-            ${model.app.sentForm === "restaurant" ? getFormThanks() : /*html*/ `
-               <div class="form form-card">
-                  <div class="form-row">
-                     <label>Dato<input type="date" required /></label>
-                     <label>Tid
-                        <select>
-                           <option>19.00</option>
-                           <option>19.30</option>
-                           <option>20.00</option>
-                           <option>20.30</option>
-                           <option>21.00</option>
-                        </select>
-                     </label>
-                     <label>Personer<input type="number" min="1" max="10" value="2" /></label>
-                  </div>
-                  <div class="form-row">
-                     <label>Navn<input type="text" required /></label>
-                     <label>E-post<input type="email" required /></label>
-                  </div>
-                  <button class="button" onclick="sendForm('restaurant')">Send forespørsel</button>
+            <div class="form form-card">
+               <div class="form-row">
+                  <label>Dato<input type="date" required /></label>
+                  <label>Tid
+                     <select>
+                        <option>19.00</option>
+                        <option>19.30</option>
+                        <option>20.00</option>
+                        <option>20.30</option>
+                        <option>21.00</option>
+                     </select>
+                  </label>
+                  <label>Personer<input type="number" min="1" max="10" value="2" /></label>
                </div>
-            `}
+               <div class="form-row">
+                  <label>Navn<input type="text" required /></label>
+                  <label>E-post<input type="email" required /></label>
+               </div>
+               <button class="button">Send forespørsel</button>
+            </div>
          </section>
       </main>
       ${footerComponent()}

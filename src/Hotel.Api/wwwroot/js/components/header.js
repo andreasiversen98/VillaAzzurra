@@ -14,7 +14,7 @@ function headerComponent() {
          <div class="site-nav site-nav-right">
             ${getNavLink("contact", "Kontakt")}
             ${getNavLink("myBooking", "Min booking")}
-            <a class="button" onclick="startBooking()">Bestill</a>
+            <a class="button" onclick="setView('booking')">Bestill</a>
          </div>
          <nav class="mobile-nav">
             ${getNavLink("rooms", "Rom og suiter")}

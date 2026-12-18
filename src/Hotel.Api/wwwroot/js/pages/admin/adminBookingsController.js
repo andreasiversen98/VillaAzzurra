@@ -1,29 +1,15 @@
 function setAdminBookingSearch(searchInput) {
-   const caretPosition = searchInput.selectionStart;
-   model.viewState.adminBookings.search = searchInput.value;
-   setView();
-   const newSearchInput = document.getElementById("admin-booking-search");
-   newSearchInput.focus();
-   newSearchInput.setSelectionRange(caretPosition, caretPosition);
+   // Lagre søketeksten, tegn på nytt og sett markøren tilbake i søkefeltet
 }
 
 function setAdminBookingStatus(status) {
-   model.viewState.adminBookings.status = status;
-   setView();
+   // Lagre valgt status i filteret og tegn på nytt
 }
 
 function setAdminBookingRoom(roomId) {
-   model.viewState.adminBookings.roomId = Number(roomId);
-   setView();
+   // Lagre valgt rom i filteret og tegn på nytt
 }
 
 function getFilteredBookings() {
-   const vs = model.viewState.adminBookings;
-   const search = vs.search.toLowerCase();
-   const bookings = model.data.bookings.filter((booking) => {
-      if (vs.status && booking.status !== vs.status) return false;
-      if (vs.roomId && booking.room.id !== vs.roomId) return false;
-      return booking.bookingNumber.toLowerCase().includes(search) || booking.guest.name.toLowerCase().includes(search);
-   });
-   return bookings.sort((a, b) => a.checkIn.localeCompare(b.checkIn));
+   // Returner bookingene som passer søk, status og rom, sortert på innsjekk
 }

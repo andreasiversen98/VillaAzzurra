@@ -1,93 +1,51 @@
 function startBooking(roomId = null) {
-   const vs = model.viewState.booking;
-   vs.step = 1;
-   vs.roomId = roomId;
-   vs.error = "";
-   setView("booking");
+   // Start bookingen på steg 1, eventuelt med et rom som allerede er valgt
 }
 
 function setBookingCheckIn(value) {
-   model.viewState.booking.checkIn = value;
+   // Lagre innsjekkdatoen i model.viewState.booking
 }
 
 function setBookingCheckOut(value) {
-   model.viewState.booking.checkOut = value;
+   // Lagre utsjekkdatoen i model.viewState.booking
 }
 
 function setBookingGuests(value) {
-   model.viewState.booking.guests = Number(value);
+   // Lagre antall gjester (som tall)
 }
 
 function setBookingName(value) {
-   model.viewState.booking.name = value;
+   // Lagre gjestens navn
 }
 
 function setBookingEmail(value) {
-   model.viewState.booking.email = value;
+   // Lagre gjestens e-post
 }
 
 function goToRoomStep() {
-   const vs = model.viewState.booking;
-   if (vs.checkIn === "" || vs.checkOut === "") {
-      vs.error = "Velg dato for innsjekk og utsjekk.";
-   } else if (vs.checkOut <= vs.checkIn) {
-      vs.error = "Utsjekk må være etter innsjekk.";
-   } else {
-      vs.error = "";
-      vs.step = 2;
-   }
-   setView();
+   // Sjekk at datoene er fylt ut og at utsjekk er etter innsjekk, og gå til steg 2 eller vis en feilmelding
 }
 
 function selectRoom(roomId) {
-   model.viewState.booking.roomId = roomId;
-   model.viewState.booking.step = 3;
-   setView();
+   // Lagre valgt rom og gå til steg 3
 }
 
 function goBack() {
-   model.viewState.booking.error = "";
-   model.viewState.booking.step--;
-   setView();
+   // Gå ett steg tilbake og fjern feilmeldingen
 }
 
 function confirmBooking() {
-   const vs = model.viewState.booking;
-   if (vs.name === "" || !vs.email.includes("@")) {
-      vs.error = "Skriv inn navn og en gyldig e-postadresse.";
-      setView();
-      return;
-   }
-   const room = getRoom(vs.roomId);
-   const booking = {
-      bookingNumber: `VA-${1001 + model.data.bookings.length}`,
-      room: { id: room.id, number: room.number, name: room.name },
-      guest: { name: vs.name, email: vs.email },
-      checkIn: vs.checkIn,
-      checkOut: vs.checkOut,
-      guests: vs.guests,
-      totalPrice: getTotalPrice(),
-      status: "Confirmed",
-   };
-   model.data.bookings.push(booking);
-   vs.bookingNumber = booking.bookingNumber;
-   vs.error = "";
-   vs.step = 4;
-   setView();
+   // Sjekk navn og e-post, lag bookingen med et bookingnummer og gå til steg 4
 }
 
 function getAvailableRooms() {
-   return model.data.rooms.filter((room) => room.beds >= model.viewState.booking.guests);
+   // Returner rommene som har plass til antall gjester (og er ledige i perioden)
 }
 
 function getNights() {
-   const vs = model.viewState.booking;
-   if (vs.checkIn === "" || vs.checkOut === "") return 0;
-   return countNights(vs.checkIn, vs.checkOut);
+   // Returner antall netter mellom innsjekk og utsjekk
 }
 
 function getTotalPrice() {
-   const room = getRoom(model.viewState.booking.roomId);
-   if (!room) return 0;
-   return getNights() * room.pricePerNight;
+   // Returner antall netter ganger prisen for valgt rom
 }

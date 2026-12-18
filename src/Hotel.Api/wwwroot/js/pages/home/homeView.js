@@ -11,17 +11,17 @@ function homeView() {
             </div>
             <div class="search-form">
                <label>Innsjekk
-                  <input type="date" min="${getToday()}" value="${vs.checkIn}" oninput="setBookingCheckIn(this.value)" />
+                  <input type="date" min="${getToday()}" value="${vs.checkIn}" />
                </label>
                <label>Utsjekk
-                  <input type="date" min="${getToday()}" value="${vs.checkOut}" oninput="setBookingCheckOut(this.value)" />
+                  <input type="date" min="${getToday()}" value="${vs.checkOut}" />
                </label>
                <label>Gjester
-                  <select onchange="setBookingGuests(this.value)">
+                  <select>
                      ${getGuestOptions(vs.guests)}
                   </select>
                </label>
-               <button class="button" onclick="searchRooms()">${getIcon("search")} Se ledige rom</button>
+               <button class="button">${getIcon("search")} Se ledige rom</button>
             </div>
          </section>
 
@@ -42,7 +42,7 @@ function homeView() {
                <p class="eyebrow">Rom og suiter</p>
                <h2>Utvalgte rom</h2>
             </div>
-            <div class="room-grid">${getRoomCards(getFeaturedRooms())}</div>
+            <div class="room-grid">${getRoomCards(model.data.rooms.filter((room) => room.featured))}</div>
             <div class="section-footer">
                <a onclick="setView('rooms')" class="button button-outline">Se alle rom og suiter</a>
             </div>
@@ -113,7 +113,7 @@ function homeView() {
          <section class="cta">
             <h2>Klar for Amalfikysten?</h2>
             <p>Bestill direkte hos oss og få gratis frokost første morgen.</p>
-            <a onclick="startBooking()" class="button button-lemon">Bestill opphold</a>
+            <a onclick="setView('booking')" class="button button-lemon">Bestill opphold</a>
          </section>
       </main>
       ${footerComponent()}

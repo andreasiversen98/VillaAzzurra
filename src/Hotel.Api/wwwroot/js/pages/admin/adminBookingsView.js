@@ -1,6 +1,6 @@
 function adminBookingsView() {
    const vs = model.viewState.adminBookings;
-   const bookings = getFilteredBookings();
+   const bookings = model.data.bookings;
    return /*html*/ `
       <div class="admin">
          ${adminSidebarComponent()}
@@ -16,14 +16,14 @@ function adminBookingsView() {
                <div class="filter-bar">
                   <label class="filter-search">${getIcon("search")}
                      <input id="admin-booking-search" type="search" placeholder="Søk på navn eller bookingnummer"
-                        value="${vs.search}" oninput="setAdminBookingSearch(this)" />
+                        value="${vs.search}" />
                   </label>
-                  <select aria-label="Status" onchange="setAdminBookingStatus(this.value)">
+                  <select aria-label="Status">
                      <option value="">Alle statuser</option>
                      <option value="Confirmed" ${vs.status === "Confirmed" ? "selected" : ""}>Bekreftet</option>
                      <option value="Cancelled" ${vs.status === "Cancelled" ? "selected" : ""}>Avbestilt</option>
                   </select>
-                  <select aria-label="Rom" onchange="setAdminBookingRoom(this.value)">
+                  <select aria-label="Rom">
                      <option value="0">Alle rom</option>
                      ${getRoomOptions(vs.roomId)}
                   </select>

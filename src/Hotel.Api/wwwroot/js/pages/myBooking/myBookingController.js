@@ -1,34 +1,23 @@
 function setMyBookingSearch(value) {
-   model.viewState.myBooking.search = value;
+   // Lagre bookingnummeret som skrives i søkefeltet
 }
 
 function findMyBooking() {
-   const vs = model.viewState.myBooking;
-   const booking = getBookingByNumber(vs.search);
-   vs.bookingNumber = booking ? booking.bookingNumber : "";
-   vs.notFound = !booking;
-   vs.showCancelConfirm = false;
-   setView();
+   // Finn bookingen med nummeret, eller vis at den ikke finnes
 }
 
 function getBookingByNumber(bookingNumber) {
-   const search = bookingNumber.trim().toUpperCase();
-   return model.data.bookings.find((booking) => booking.bookingNumber === search);
+   // Returner bookingen med dette nummeret (uavhengig av store og små bokstaver)
 }
 
 function askToCancel() {
-   model.viewState.myBooking.showCancelConfirm = true;
-   setView();
+   // Vis «Er du sikker?» før avbestilling
 }
 
 function keepBooking() {
-   model.viewState.myBooking.showCancelConfirm = false;
-   setView();
+   // Skjul «Er du sikker?» igjen
 }
 
 function cancelBooking() {
-   const vs = model.viewState.myBooking;
-   getBookingByNumber(vs.bookingNumber).status = "Cancelled";
-   vs.showCancelConfirm = false;
-   setView();
+   // Sett statusen til bookingen til Cancelled
 }

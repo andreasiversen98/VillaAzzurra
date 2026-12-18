@@ -5,6 +5,5 @@ function openRoom(roomId) {
 }
 
 function selectImage(index) {
-   model.viewState.room.selectedImage = index;
-   setView();
+   // Lagre hvilket bilde som er valgt i galleriet, og tegn på nytt
 }

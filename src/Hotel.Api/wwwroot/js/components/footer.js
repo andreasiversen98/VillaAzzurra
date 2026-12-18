@@ -27,12 +27,10 @@ function footerComponent() {
             <div>
                <h4>Nyhetsbrev</h4>
                <p>Få tilbud og nyheter fra Amalfikysten et par ganger i året.</p>
-               ${model.app.sentForm === "newsletter" ? getFormThanks() : /*html*/ `
-                  <div class="newsletter-form">
-                     <input type="email" placeholder="Din e-postadresse" aria-label="E-post" />
-                     <button class="button button-lemon" onclick="sendForm('newsletter')">Meld på</button>
-                  </div>
-               `}
+               <div class="newsletter-form">
+                  <input type="email" placeholder="Din e-postadresse" aria-label="E-post" />
+                  <button class="button button-lemon">Meld på</button>
+               </div>
             </div>
          </div>
          <div class="footer-bottom">

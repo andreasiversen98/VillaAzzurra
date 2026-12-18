@@ -67,25 +67,25 @@ function getDatesStep() {
       <div class="form">
          <div class="form-row">
             <label>Innsjekk
-               <input type="date" min="${getToday()}" value="${vs.checkIn}" oninput="setBookingCheckIn(this.value)" />
+               <input type="date" min="${getToday()}" value="${vs.checkIn}" />
             </label>
             <label>Utsjekk
-               <input type="date" min="${getToday()}" value="${vs.checkOut}" oninput="setBookingCheckOut(this.value)" />
+               <input type="date" min="${getToday()}" value="${vs.checkOut}" />
             </label>
             <label>Gjester
-               <select onchange="setBookingGuests(this.value)">${getGuestOptions(vs.guests)}</select>
+               <select>${getGuestOptions(vs.guests)}</select>
             </label>
          </div>
          ${getBookingError()}
          <div class="button-row">
-            <button class="button" onclick="goToRoomStep()">Se ledige rom ${getIcon("arrow-right")}</button>
+            <button class="button">Se ledige rom ${getIcon("arrow-right")}</button>
          </div>
       </div>
    `;
 }
 
 function getRoomStep() {
-   const rooms = getAvailableRooms();
+   const rooms = model.data.rooms;
    let html = "";
    for (const room of rooms) {
       const selected = room.id === model.viewState.booking.roomId ? "selected" : "";
@@ -99,7 +99,7 @@ function getRoomStep() {
             </div>
             <div class="room-option-price">
                <p class="price">${formatPrice(room.pricePerNight)} <small>/ natt</small></p>
-               <button class="button" onclick="selectRoom(${room.id})">Velg</button>
+               <button class="button">Velg</button>
             </div>
          </article>
       `;
@@ -109,7 +109,7 @@ function getRoomStep() {
       ${rooms.length === 0 ? /*html*/ `<p class="message">Ingen rom passer for så mange gjester. Prøv færre gjester, eller kontakt oss.</p>` : ""}
       <div class="room-options">${html}</div>
       <div class="button-row">
-         <button class="button button-outline" onclick="goBack()">${getIcon("arrow-left")} Tilbake</button>
+         <button class="button button-outline">${getIcon("arrow-left")} Tilbake</button>
       </div>
    `;
 }
@@ -120,18 +120,18 @@ function getGuestStep() {
       <h2>Dine opplysninger</h2>
       <div class="form">
          <label>Fullt navn
-            <input type="text" value="${vs.name}" oninput="setBookingName(this.value)" />
+            <input type="text" value="${vs.name}" />
          </label>
          <label>E-post
-            <input type="email" value="${vs.email}" oninput="setBookingEmail(this.value)" />
+            <input type="email" value="${vs.email}" />
          </label>
          <label>Ønsker eller spørsmål (valgfritt)
             <textarea rows="3"></textarea>
          </label>
          ${getBookingError()}
          <div class="button-row">
-            <button class="button button-outline" onclick="goBack()">${getIcon("arrow-left")} Tilbake</button>
-            <button class="button" onclick="confirmBooking()">Bekreft booking</button>
+            <button class="button button-outline">${getIcon("arrow-left")} Tilbake</button>
+            <button class="button">Bekreft booking</button>
          </div>
       </div>
    `;
@@ -158,8 +158,6 @@ function getConfirmation() {
 function getBookingSummary() {
    const vs = model.viewState.booking;
    const room = getRoom(vs.roomId);
-   const nights = getNights();
-   const showPrice = room && nights > 0;
    return /*html*/ `
       <aside class="booking-card">
          <h3>Din reise</h3>
@@ -168,8 +166,7 @@ function getBookingSummary() {
             <div><dt>Utsjekk</dt><dd>${vs.checkOut ? formatDate(vs.checkOut) : "–"}</dd></div>
             <div><dt>Gjester</dt><dd>${vs.guests}</dd></div>
             <div><dt>Rom</dt><dd>${room ? room.name : "–"}</dd></div>
-            ${showPrice ? /*html*/ `<div><dt>${nights} × ${formatPrice(room.pricePerNight)}</dt><dd>${formatPrice(getTotalPrice())}</dd></div>` : ""}
-            <div class="summary-total"><dt>Totalt</dt><dd>${showPrice ? formatPrice(getTotalPrice()) : "–"}</dd></div>
+            <div class="summary-total"><dt>Totalt</dt><dd>–</dd></div>
          </dl>
          <p class="muted">${getIcon("calendar")} Gratis avbestilling inntil 7 dager før ankomst.</p>
       </aside>

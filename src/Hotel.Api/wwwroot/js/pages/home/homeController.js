@@ -1,9 +1,7 @@
 function getFeaturedRooms() {
-   return model.data.rooms.filter((room) => room.featured);
+   // Returner rommene som skal vises under «Utvalgte rom» (featured: true)
 }
 
 function searchRooms() {
-   model.viewState.booking.roomId = null;
-   setView("booking");
-   goToRoomStep();
+   // Gå til bookingen med datoene fra forsiden, og hopp rett til steg 2 hvis de er gyldige
 }

@@ -65,28 +65,26 @@ function spaView() {
                <p class="eyebrow">Prenota</p>
                <h2>Bestill time</h2>
             </div>
-            ${model.app.sentForm === "spa" ? getFormThanks() : /*html*/ `
-               <div class="form form-card">
-                  <div class="form-row">
-                     <label>Behandling
-                        <select>
-                           <option>Massasje med sitronolje</option>
-                           <option>Ansiktsbehandling Mediterranea</option>
-                           <option>Varme steiner</option>
-                           <option>Massasje for to</option>
-                           <option>Fotbehandling</option>
-                           <option>Spa-dag</option>
-                        </select>
-                     </label>
-                     <label>Dato<input type="date" required /></label>
-                  </div>
-                  <div class="form-row">
-                     <label>Navn<input type="text" required /></label>
-                     <label>E-post<input type="email" required /></label>
-                  </div>
-                  <button class="button" onclick="sendForm('spa')">Send forespørsel</button>
+            <div class="form form-card">
+               <div class="form-row">
+                  <label>Behandling
+                     <select>
+                        <option>Massasje med sitronolje</option>
+                        <option>Ansiktsbehandling Mediterranea</option>
+                        <option>Varme steiner</option>
+                        <option>Massasje for to</option>
+                        <option>Fotbehandling</option>
+                        <option>Spa-dag</option>
+                     </select>
+                  </label>
+                  <label>Dato<input type="date" required /></label>
                </div>
-            `}
+               <div class="form-row">
+                  <label>Navn<input type="text" required /></label>
+                  <label>E-post<input type="email" required /></label>
+               </div>
+               <button class="button">Send forespørsel</button>
+            </div>
          </section>
       </main>
       ${footerComponent()}

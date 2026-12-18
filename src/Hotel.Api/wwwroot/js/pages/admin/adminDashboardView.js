@@ -1,4 +1,7 @@
 function adminDashboardView() {
+   const today = getToday();
+   const checkIns = model.data.bookings.filter((booking) => booking.checkIn === today);
+   const checkOuts = model.data.bookings.filter((booking) => booking.checkOut === today);
    return /*html*/ `
       <div class="admin">
          ${adminSidebarComponent()}
@@ -11,20 +14,20 @@ function adminDashboardView() {
             </header>
 
             <section class="stat-grid">
-               ${getStatCard("log-in", "Innsjekk i dag", getTodaysCheckIns().length)}
-               ${getStatCard("log-out", "Utsjekk i dag", getTodaysCheckOuts().length)}
-               ${getStatCard("bed", "Belegg i natt", getOccupancy() + " %", `${getOccupiedRoomCount()} av ${model.data.rooms.length} rom`)}
-               ${getStatCard("calendar", "Kommende bookinger", getUpcomingBookingCount())}
+               ${getStatCard("log-in", "Innsjekk i dag", checkIns.length)}
+               ${getStatCard("log-out", "Utsjekk i dag", checkOuts.length)}
+               ${getStatCard("bed", "Belegg i natt", "67 %", "4 av 6 rom")}
+               ${getStatCard("calendar", "Kommende bookinger", 4)}
             </section>
 
             <div class="admin-columns">
                <section class="panel">
                   <h2>Innsjekk i dag</h2>
-                  ${getGuestList(getTodaysCheckIns())}
+                  ${getGuestList(checkIns)}
                </section>
                <section class="panel">
                   <h2>Utsjekk i dag</h2>
-                  ${getGuestList(getTodaysCheckOuts())}
+                  ${getGuestList(checkOuts)}
                </section>
             </div>
          </main>

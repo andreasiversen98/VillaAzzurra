@@ -130,18 +130,18 @@ function createSampleBooking(bookingNumber, roomId, name, email, daysUntilCheckI
 
 function createSampleBookings() {
    model.data.bookings = [
-      createSampleBooking("VA-1001", 2, "Ingrid Solberg", "ingrid.solberg@example.com", -3, 3, 2),
-      createSampleBooking("VA-1002", 4, "Marco Rossi", "marco.rossi@example.com", 0, 4, 4),
-      createSampleBooking("VA-1003", 6, "Sofie Hansen", "sofie.hansen@example.com", -1, 5, 2),
-      createSampleBooking("VA-1004", 1, "Lukas Berg", "lukas.berg@example.com", 0, 2, 2),
-      createSampleBooking("VA-1005", 3, "Emma Laurent", "emma.laurent@example.com", -2, 2, 2),
-      createSampleBooking("VA-1006", 5, "Anders Lie", "anders.lie@example.com", 3, 4, 3),
-      createSampleBooking("VA-1007", 2, "Giulia Bianchi", "giulia.bianchi@example.com", 2, 3, 2),
-      createSampleBooking("VA-1008", 1, "Thomas Müller", "thomas.muller@example.com", 7, 7, 1, "Cancelled"),
-      createSampleBooking("VA-1009", 3, "Nora Kristiansen", "nora.kristiansen@example.com", 5, 3, 2),
-      createSampleBooking("VA-1010", 6, "James Carter", "james.carter@example.com", 14, 4, 2),
-      createSampleBooking("VA-1011", 4, "Hanna Johansen", "hanna.johansen@example.com", 10, 5, 3, "Cancelled"),
       createSampleBooking("VA-1012", 5, "Olivia Brown", "olivia.brown@example.com", -10, 3, 2),
+      createSampleBooking("VA-1001", 2, "Ingrid Solberg", "ingrid.solberg@example.com", -3, 3, 2),
+      createSampleBooking("VA-1005", 3, "Emma Laurent", "emma.laurent@example.com", -2, 2, 2),
+      createSampleBooking("VA-1003", 6, "Sofie Hansen", "sofie.hansen@example.com", -1, 5, 2),
+      createSampleBooking("VA-1002", 4, "Marco Rossi", "marco.rossi@example.com", 0, 4, 4),
+      createSampleBooking("VA-1004", 1, "Lukas Berg", "lukas.berg@example.com", 0, 2, 2),
       createSampleBooking("VA-1013", 3, "Erik Nilsen", "erik.nilsen@example.com", 0, 3, 2),
+      createSampleBooking("VA-1007", 2, "Giulia Bianchi", "giulia.bianchi@example.com", 2, 3, 2),
+      createSampleBooking("VA-1006", 5, "Anders Lie", "anders.lie@example.com", 3, 4, 3),
+      createSampleBooking("VA-1009", 3, "Nora Kristiansen", "nora.kristiansen@example.com", 5, 3, 2),
+      createSampleBooking("VA-1008", 1, "Thomas Müller", "thomas.muller@example.com", 7, 7, 1, "Cancelled"),
+      createSampleBooking("VA-1011", 4, "Hanna Johansen", "hanna.johansen@example.com", 10, 5, 3, "Cancelled"),
+      createSampleBooking("VA-1010", 6, "James Carter", "james.carter@example.com", 14, 4, 2),
    ];
 }

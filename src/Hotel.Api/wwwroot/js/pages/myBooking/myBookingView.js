@@ -12,11 +12,9 @@ function myBookingView() {
          <section class="section narrow">
             <div class="lookup-form">
                <label>Bookingnummer
-                  <input type="text" placeholder="f.eks. VA-1001" value="${vs.search}"
-                     oninput="setMyBookingSearch(this.value)"
-                     onkeydown="if (event.key === 'Enter') findMyBooking()" />
+                  <input type="text" placeholder="f.eks. VA-1001" value="${vs.search}" />
                </label>
-               <button class="button" onclick="findMyBooking()">${getIcon("search")} Finn booking</button>
+               <button class="button">${getIcon("search")} Finn booking</button>
             </div>
             <div>${getMyBookingResult()}</div>
          </section>
@@ -32,7 +30,7 @@ function getMyBookingResult() {
    `;
    if (!vs.bookingNumber) return "";
 
-   const booking = getBookingByNumber(vs.bookingNumber);
+   const booking = model.data.bookings.find((booking) => booking.bookingNumber === vs.bookingNumber);
    return /*html*/ `
       <article class="booking-summary">
          <header>
@@ -58,13 +56,13 @@ function getMyBookingResult() {
 
 function getCancelArea() {
    if (!model.viewState.myBooking.showCancelConfirm) return /*html*/ `
-      <button class="button button-outline" onclick="askToCancel()">Avbestill bookingen</button>
+      <button class="button button-outline">Avbestill bookingen</button>
    `;
    return /*html*/ `
       <p>Er du sikker på at du vil avbestille? Dette kan ikke angres.</p>
       <div class="button-row">
-         <button class="button button-danger" onclick="cancelBooking()">Ja, avbestill</button>
-         <button class="button button-outline" onclick="keepBooking()">Nei, behold</button>
+         <button class="button button-danger">Ja, avbestill</button>
+         <button class="button button-outline">Nei, behold</button>
       </div>
    `;
 }

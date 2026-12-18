@@ -1,24 +1,23 @@
 function getConfirmedBookings() {
-   return model.data.bookings.filter((booking) => booking.status === "Confirmed");
+   // Returner bookingene som ikke er avbestilt
 }
 
 function getTodaysCheckIns() {
-   return getConfirmedBookings().filter((booking) => booking.checkIn === getToday());
+   // Returner bookingene som sjekker inn i dag
 }
 
 function getTodaysCheckOuts() {
-   return getConfirmedBookings().filter((booking) => booking.checkOut === getToday());
+   // Returner bookingene som sjekker ut i dag
 }
 
 function getOccupiedRoomCount() {
-   const today = getToday();
-   return getConfirmedBookings().filter((booking) => booking.checkIn <= today && booking.checkOut > today).length;
+   // Returner hvor mange rom som er opptatt i natt
 }
 
 function getUpcomingBookingCount() {
-   return getConfirmedBookings().filter((booking) => booking.checkIn > getToday()).length;
+   // Returner hvor mange bookinger som starter etter i dag
 }
 
 function getOccupancy() {
-   return Math.round((getOccupiedRoomCount() / model.data.rooms.length) * 100);
+   // Returner belegget i prosent (opptatte rom delt på alle rom)
 }
